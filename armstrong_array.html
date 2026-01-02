@@ -1,0 +1,19 @@
+<script>
+    var a = [1257, 456, 234, 153]
+    for (var i = 0; i < a.length; i++) {
+        var n = a[i]
+        var s = 0
+        var num = n
+        while (n > 0) {
+            rem = n % 10
+            s = s + rem * rem * rem
+            n = parseInt(n / 10)
+        }
+        if (num == s) {
+            document.write(num + " Armstrong<br>")
+        }
+        else {
+            document.write(num + " Not Armstrong<br>")
+        }
+    }
+</script>

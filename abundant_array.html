@@ -1,0 +1,19 @@
+<script>
+    var a = [36, 45, 23, 67]
+    for (var i = 0; i < a.length; i++) {
+        let n = a[i]
+        let sum = 0
+        for (var j = 1; j <= n; j++) {
+            if (n % j == 0) {
+                sum = sum + j
+            }
+        }
+        if (sum > n) {
+            document.write(n + " Abundant number<br>")
+        }
+        else {
+            document.write(n + " Not Abundant number<br>")
+        }
+    }
+
+</script>

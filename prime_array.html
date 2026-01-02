@@ -1,0 +1,19 @@
+<script>
+    var a = [22, 67, 78, 83]
+    for (var i = 0; i < a.length; i++) {
+        var n = a[i]
+        let c = 1
+        for (j = 2; j < n; j++) {
+            if (n % j == 0) {
+                c++
+                break
+            }
+        }
+        if (c == 1) {
+            document.write(n + " Prime<br>")
+        }
+        else {
+            document.write(n + " Not Prime<br>")
+        }
+    }
+</script>

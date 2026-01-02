@@ -1,0 +1,14 @@
+<script>
+    var a = [1251, 454, 746, 151]
+    for (var i = 0; i < a.length; i++) {
+        let num = a[i]
+        document.write("Number" + num + "<br>")
+        let rev = 0
+        do {
+            let digit = num % 10
+            rev = rev * 10 + digit
+            num = parseInt(num / 10)
+        } while (num > 0)
+        document.write("Reverse number:" + rev + "<br>")
+    }
+</script>
