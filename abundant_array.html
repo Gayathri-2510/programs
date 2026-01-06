@@ -1,9 +1,13 @@
 <script>
-    var a = [36, 45, 23, 67]
+    let a = []
+    let length=parseInt(prompt("enter the length"))
+    for(var i=0;i<length;i++){
+       a[i]=parseInt(prompt("enter the element"))
+    }
     for (var i = 0; i < a.length; i++) {
         let n = a[i]
         let sum = 0
-        for (var j = 1; j <= n; j++) {
+        for (var j = 1; j < n; j++) {
             if (n % j == 0) {
                 sum = sum + j
             }
